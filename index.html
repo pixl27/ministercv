@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quel ministre êtes-vous ?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="awaiting-name">
+  <div class="background-layer" aria-hidden="true">
+    <div class="blurred-circle circle-one"></div>
+    <div class="blurred-circle circle-two"></div>
+    <div class="blurred-circle circle-three"></div>
+  </div>
+  <main class="app-shell">
+    <header class="app-header">
+      <div class="title-hero" aria-hidden="true">
+        <span class="title-glow">Quel ministre</span>
+        <span class="title-glow">êtes-vous&nbsp;?</span>
+      </div>
+      <h1 class="sr-only">Quel ministre êtes-vous&nbsp;?</h1>
+      <p>Découvrez instantanément votre portefeuille ministériel aléatoire et visualisez le CV parfaitement ajusté à ce rôle.</p>
+      <div class="controls" role="group" aria-label="Générateur de profil ministériel">
+        <label class="sr-only" for="name-input">Votre nom complet</label>
+        <input id="name-input" type="text" placeholder="Saisissez votre nom complet" autocomplete="name">
+        <button id="generate-btn" type="button">Générer un nouveau profil</button>
+      </div>
+    </header>
+
+    <section class="content-grid">
+      <article class="cv-card" id="cv-canvas">
+        <header class="profile-header">
+          <div class="avatar" id="avatar" aria-hidden="true">GM</div>
+          <div class="profile-info">
+            <h2 id="minister-title" class="role-title">Ministre de l'Économie et des Finances</h2>
+            <p id="minister-name" class="person-name">Gabrielle Martin</p>
+            <span id="minister-tagline" class="tagline">Gardienne de la stabilité macroéconomique</span>
+          </div>
+        </header>
+
+        <section class="cv-section">
+          <h3>Aperçu stratégique</h3>
+          <p id="minister-summary">Responsable de la politique budgétaire nationale, des réformes fiscales et du pilotage de la dette souveraine.</p>
+        </section>
+
+        <section class="cv-section">
+          <h3>Portrait institutionnel</h3>
+          <p id="minister-biography">Actrice clé de la trajectoire économique du pays avec une expérience confirmée des grands arbitrages interministériels.</p>
+        </section>
+
+        <section class="cv-section">
+          <h3>Axes d'action prioritaires</h3>
+          <ul id="minister-missions" class="chip-list">
+            <li>Stabiliser l'inflation tout en soutenant l'investissement</li>
+            <li>Négocier des budgets responsables avec les partenaires européens</li>
+          </ul>
+        </section>
+
+        <section class="cv-section metrics" aria-label="Indicateurs clés">
+          <div class="metric" data-index="0">
+            <span class="metric-value" id="metric-value-1">98&nbsp;%</span>
+            <span class="metric-label" id="metric-label-1">Taux de réalisation budgétaire</span>
+          </div>
+          <div class="metric" data-index="1">
+            <span class="metric-value" id="metric-value-2">45&nbsp;Md€</span>
+            <span class="metric-label" id="metric-label-2">Investissements fléchés</span>
+          </div>
+          <div class="metric" data-index="2">
+            <span class="metric-value" id="metric-value-3">12</span>
+            <span class="metric-label" id="metric-label-3">Réformes adoptées</span>
+          </div>
+        </section>
+
+        <section class="cv-section">
+          <h3>Initiatives marquantes</h3>
+          <ul id="minister-highlights" class="bullet-list">
+            <li>A mis en place un plan de relance verte de 25&nbsp;Md€</li>
+          </ul>
+        </section>
+
+        <section class="cv-section">
+          <h3>Plan d'action à 90 jours</h3>
+          <ul id="minister-roadmap" class="bullet-list">
+            <li>Déployer un audit flash des politiques publiques prioritaires</li>
+          </ul>
+        </section>
+
+        <section class="cv-section">
+          <h3>Parcours express</h3>
+          <ul id="minister-journey" class="timeline-list">
+            <li>2017 · Secrétaire générale adjointe au ministère des Finances</li>
+          </ul>
+        </section>
+
+        <section class="cv-section quote-block" aria-label="Citation clé">
+          <blockquote>
+            <p id="minister-quote">«&nbsp;La confiance économique est notre meilleure ressource collective.&nbsp;»</p>
+            <cite id="minister-quote-author">Gabrielle Martin, Interview Matignon 2025</cite>
+          </blockquote>
+        </section>
+
+        <section class="cv-section grid">
+          <div>
+            <h3>Compétences clés</h3>
+            <ul id="minister-skills" class="tag-cloud">
+              <li>Macroéconomie</li>
+              <li>Négociation budgétaire</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Formation & réseaux</h3>
+            <p id="minister-training">ENA, Promotion Victor Hugo · Institut des Finances Publiques</p>
+            <p id="minister-networks" class="meta">Réseaux&nbsp;: Eurogroupe · OCDE · Conseil des ministres de l'Économie</p>
+          </div>
+        </section>
+
+        <footer class="profile-footer">
+          <div>
+            <span class="label">Contact privé</span>
+            <a id="minister-email" href="mailto:gabrielle.martin@gouvernement.fr">gabrielle.martin@gouvernement.fr</a>
+          </div>
+          <div>
+            <span class="label">Cabinet</span>
+            <span id="minister-cabinet">Direction du Budget, 139 rue de Bercy, Paris 12e</span>
+          </div>
+        </footer>
+
+        <div class="action-bar">
+          <button id="download-pdf" type="button">Télécharger le CV en PDF</button>
+        </div>
+      </article>
+    </section>
+
+    <footer class="app-footer">
+      <small>Scénarios fictifs inspirés des institutions françaises · Rafraîchissez pour explorer d'autres profils ministériels.</small>
+    </footer>
+  </main>
+
+  <div class="modal-backdrop" id="congratz-modal" hidden>
+  <div class="modal-card" id="congratz-card" role="dialog" aria-modal="true" aria-labelledby="modal-name modal-title" aria-describedby="modal-description" tabindex="-1">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Fermer la fenêtre">×</button>
+      <div class="modal-content">
+        <span class="modal-spark">✨</span>
+        <p class="modal-label" id="modal-description">Identité confirmée</p>
+        <h2 class="modal-name" id="modal-name">Gabrielle Martin</h2>
+        <p class="modal-headline">Congratz&nbsp;! Vous êtes le ou la <span id="modal-title">Ministre de l'Économie et des Finances</span>.</p>
+        <button class="modal-action" id="modal-action" type="button">Voir mon CV</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" integrity="sha512-qZvrmS2ekKPF2mSznTQsxqPgnpkI4DNTlrdUmTzrDgektczlKNRRhy5X5AAOnx5S09ydFYWWNSfcEqDTTHgtNA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
